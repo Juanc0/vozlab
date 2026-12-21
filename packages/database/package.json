@@ -46,7 +46,7 @@
     "@types/pg": "^8.23.0",
     "drizzle-kit": "^0.31.11",
     "jsonwebtoken": "^9.0.2",
-    "tsx": "^4.19.0",
+    "tsx": "^4.23.16",
     "typescript": "^5.0.0"
   }
 }
